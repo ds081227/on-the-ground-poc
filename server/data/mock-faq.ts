@@ -1,0 +1,68 @@
+import type { FaqItem } from '#shared/types'
+
+export const mockFaq: FaqItem[] = [
+  {
+    id: 1,
+    questionEn: 'How do I book the venue?',
+    questionZh: '如何預約場地？',
+    answerEn: 'You can check available dates on our Calendar page, then contact us via WhatsApp or email to make an inquiry. Once the details are confirmed and payment is arranged, your booking will be locked in and reflected on the calendar.',
+    answerZh: '您可以在我們的日曆頁面查看可用日期，然後通過WhatsApp或電子郵件聯繫我們進行查詢。確認詳情並安排付款後，您的預訂將被鎖定並反映在日曆上。',
+    sortOrder: 1,
+  },
+  {
+    id: 2,
+    questionEn: 'What are the available time slots?',
+    questionZh: '有哪些可用時段？',
+    answerEn: 'We offer two sessions per day: AM (morning to early afternoon) and PM (afternoon to evening). You may book one session or both for a full-day rental. Exact hours can be discussed based on your event needs.',
+    answerZh: '我們每天提供兩個時段：上午場（早上至下午初段）和下午場（下午至晚上）。您可以預訂一個時段或兩個時段作全日租用。具體時間可根據您的活動需求商議。',
+    sortOrder: 2,
+  },
+  {
+    id: 3,
+    questionEn: 'What is the capacity of the venue?',
+    questionZh: '場地容量是多少？',
+    answerEn: 'Our space comfortably accommodates up to 50 guests for standing events and around 30 for seated arrangements. For exhibitions, the layout can be customized to suit your requirements.',
+    answerZh: '我們的空間可舒適容納最多50位站立活動的賓客，約30位就座安排。展覽方面，佈局可根據您的需求定制。',
+    sortOrder: 3,
+  },
+  {
+    id: 4,
+    questionEn: 'Can I bring my own equipment?',
+    questionZh: '可以自備器材嗎？',
+    answerEn: 'Yes, you are welcome to bring your own equipment. We provide basic amenities including tables, chairs, a sound system, and a projector. Please let us know in advance what you plan to bring so we can prepare accordingly.',
+    answerZh: '可以，歡迎您自備器材。我們提供基本設施，包括桌椅、音響系統和投影機。請提前告知您計劃攜帶的物品，以便我們做好相應準備。',
+    sortOrder: 4,
+  },
+  {
+    id: 5,
+    questionEn: 'Is catering available?',
+    questionZh: '提供餐飲服務嗎？',
+    answerEn: 'We do not provide in-house catering, but you are welcome to arrange your own catering or food delivery. We can also recommend trusted local catering partners upon request.',
+    answerZh: '我們不提供內部餐飲服務，但歡迎您自行安排外燴或外賣。我們也可以應要求推薦值得信賴的本地餐飲合作夥伴。',
+    sortOrder: 5,
+  },
+  {
+    id: 6,
+    questionEn: 'What is the cancellation policy?',
+    questionZh: '取消政策是什麼？',
+    answerEn: 'Cancellations made more than 14 days before the event date are eligible for a full refund. Cancellations within 7–14 days will receive a 50% refund. Cancellations less than 7 days before the event are non-refundable. Rescheduling is subject to availability.',
+    answerZh: '活動日期前14天以上取消可獲全額退款。7至14天內取消可獲50%退款。活動前少於7天取消恕不退款。改期視乎檔期而定。',
+    sortOrder: 6,
+  },
+  {
+    id: 7,
+    questionEn: 'Is parking available?',
+    questionZh: '有停車位嗎？',
+    answerEn: 'We do not have dedicated parking, but there are several public car parks within a 5-minute walk. The venue is also easily accessible by public transport — we are a short walk from the nearest MTR station.',
+    answerZh: '我們沒有專用停車位，但步行5分鐘範圍內有多個公共停車場。場地亦方便乘搭公共交通工具到達——距離最近的港鐵站僅數分鐘步程。',
+    sortOrder: 7,
+  },
+  {
+    id: 8,
+    questionEn: 'Is the venue accessible?',
+    questionZh: '場地是否無障礙？',
+    answerEn: 'Our ground-floor venue is wheelchair accessible with step-free entry. If you have specific accessibility requirements, please contact us in advance and we will do our best to accommodate your needs.',
+    answerZh: '我們的地面層場地設有無障礙輪椅通道及無梯級入口。如您有特殊無障礙需求，請提前聯繫我們，我們將盡力配合您的需要。',
+    sortOrder: 8,
+  },
+]
